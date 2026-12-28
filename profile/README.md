@@ -11,12 +11,12 @@ We collect practical, open-source projects for GL.iNet and OpenWrt users: router
 ## At a Glance
 
 - `48` public repositories
-- `2,842` GitHub stars in total
-- Automatically updated on `27 Dec 2026, 12:47`
+- `2,827` GitHub stars in total
+- Automatically updated on `28 Dec 2026, 15:16`
 
 ## Newest Additions
 
-7 repositories added since 28 Sept 2026.
+5 repositories added since 29 Sept 2026.
 
 | Repository | Description | Added | Author |
 | --- | --- | --- | --- |
@@ -25,8 +25,6 @@ We collect practical, open-source projects for GL.iNet and OpenWrt users: router
 | [glinet-csa-2026-01](https://github.com/GLiNet-Community-Scripts/glinet-csa-2026-01) | Detection & Mitigation script for the CSA-2026-01 security incident on GL.iNet Routers and KVM devices. | 22 Nov 2026 | admonstrator |
 | [MudiModem](https://github.com/GLiNet-Community-Scripts/MudiModem) | Modem control panel for the GL-E5800 (Mudi) stock web admin — band lock, cell lock, AT console, SIM/APN, community AT library. | 13 Oct 2026 | kevinherzig |
 | [community-website](https://github.com/GLiNet-Community-Scripts/community-website) | No description provided | 2 Oct 2026 | GLiNet-Community-Scripts |
-| [gl-image](https://github.com/GLiNet-Community-Scripts/gl-image) | No description provided | 28 Sept 2026 | gl-inet |
-| [glinet-panel-ui](https://github.com/GLiNet-Community-Scripts/glinet-panel-ui) | No description provided | 28 Sept 2026 | blogic |
 
 ## Repository Overview
 
@@ -42,7 +40,7 @@ The following list is generated automatically from all public repositories in th
 | [flint2-vlan-tools](https://github.com/GLiNet-Community-Scripts/flint2-vlan-tools) | VLAN setup scripts and LuCI dashboard for GL.iNet Flint 2 | 2 | DJKatastrof | [DJKatastrof/flint2-vlan-tools](https://github.com/DJKatastrof/flint2-vlan-tools) | 18 Oct 2026 |
 | [gl-e5800-dashboard](https://github.com/GLiNet-Community-Scripts/gl-e5800-dashboard) | Custom touch dashboard for the GL.iNet GL-E5800's built-in screen (replaces the stock UI) | 29 | robavionix | [robavionix/gl-e5800-dashboard](https://github.com/robavionix/gl-e5800-dashboard) | 10 Dec 2026 |
 | [gl-fygc-helper](https://github.com/GLiNet-Community-Scripts/gl-fygc-helper) | Persistently remove or restore GoodCloud from your GL.iNet router’s admin panel. | 14 | RemoteToHome-io | [RemoteToHome-io/gl-fygc-helper](https://github.com/RemoteToHome-io/gl-fygc-helper) | 25 Dec 2026 |
-| [gl-image](https://github.com/GLiNet-Community-Scripts/gl-image) | No description provided | 19 | gl-inet | [gl-inet/gl-image](https://github.com/gl-inet/gl-image) | 13 Oct 2026 |
+| [gl-image](https://github.com/GLiNet-Community-Scripts/gl-image) | No description provided | 0 | wickedyoda | [wickedyoda/gl-image](https://github.com/wickedyoda/gl-image) | 13 Oct 2026 |
 | [GL-iNet_utils](https://github.com/GLiNet-Community-Scripts/GL-iNet_utils) | Interactive toolkit for managing, tuning, and monitoring GL.iNet OpenWrt routers — hardware insights, AdGuardHome, benchmarks, web terminal, and more. | 29 | GLiNet-Community-Scripts | [GLiNet-Community-Scripts/GL-iNet_utils](https://github.com/GLiNet-Community-Scripts/GL-iNet_utils) | 19 Dec 2026 |
 | [gl-tailscale-fix](https://github.com/GLiNet-Community-Scripts/gl-tailscale-fix) | Tailscale enhancements for GL.iNet routers - exit node advertisement, policy kill switch, guest network routing, GL subnet routing fix, version management | 188 | RemoteToHome-io | [RemoteToHome-io/gl-tailscale-fix](https://github.com/RemoteToHome-io/gl-tailscale-fix) | 10 Oct 2026 |
 | [GL.iNet-CellularModels-SMSonBoot](https://github.com/GLiNet-Community-Scripts/GL.iNet-CellularModels-SMSonBoot) | Script to send SMS on Router Reboot | 3 | techrelay | [techrelay/GL.iNet-CellularModels-SMSonBoot](https://github.com/techrelay/GL.iNet-CellularModels-SMSonBoot) | 29 Nov 2026 |
@@ -60,7 +58,7 @@ The following list is generated automatically from all public repositories in th
 | [glikvm-macos](https://github.com/GLiNet-Community-Scripts/glikvm-macos) | Unofficial macOS GLKVM desktop client build (GL-iNet Comet / RM1 / RM10) with glikvm-mod applied | 4 | emaspa | [emaspa/glikvm-macos](https://github.com/emaspa/glikvm-macos) | 10 Dec 2026 |
 | [glikvm-mod](https://github.com/GLiNet-Community-Scripts/glikvm-mod) | Patches for the GLKVM Windows desktop client: sessions in separate windows, paste local clipboard into the remote machine, settings UI | 0 | emaspa | [emaspa/glikvm-mod](https://github.com/emaspa/glikvm-mod) | 12 Sept 2026 |
 | [Glinet_discord_bot](https://github.com/GLiNet-Community-Scripts/Glinet_discord_bot) | Discord bot for GL.iNet community with firmware monitoring and Tailscale automation | 1 | wickedyoda | [wickedyoda/Glinet_discord_bot](https://github.com/wickedyoda/Glinet_discord_bot) | 17 Aug 2026 |
-| [glinet-adguard-updater](https://github.com/GLiNet-Community-Scripts/glinet-adguard-updater) | This script updates the AdGuard Home installation on GL.iNet routers. | 193 | admonstrator | [admonstrator/glinet-adguard-updater](https://github.com/admonstrator/glinet-adguard-updater) | 15 Dec 2026 |
+| [glinet-adguard-updater](https://github.com/GLiNet-Community-Scripts/glinet-adguard-updater) | This script updates the AdGuard Home installation on GL.iNet routers. | 194 | admonstrator | [admonstrator/glinet-adguard-updater](https://github.com/admonstrator/glinet-adguard-updater) | 15 Dec 2026 |
 | [Glinet-Bandwidth-script](https://github.com/GLiNet-Community-Scripts/Glinet-Bandwidth-script) | Per-VLAN/SSID QoS bandwidth priority script for GL.iNet Flint 3 using HTB + CAKE | 1 | wickedyoda | [wickedyoda/Glinet-Bandwidth-script](https://github.com/wickedyoda/Glinet-Bandwidth-script) | 13 Sept 2026 |
 | [glinet-csa-2026-01](https://github.com/GLiNet-Community-Scripts/glinet-csa-2026-01) | Detection & Mitigation script for the CSA-2026-01 security incident on GL.iNet Routers and KVM devices. | 42 | admonstrator | [admonstrator/glinet-csa-2026-01](https://github.com/admonstrator/glinet-csa-2026-01) | 25 Nov 2026 |
 | [glinet-panel-ui](https://github.com/GLiNet-Community-Scripts/glinet-panel-ui) | No description provided | 12 | blogic | [blogic/glinet-panel-ui](https://github.com/blogic/glinet-panel-ui) | 10 Dec 2026 |
@@ -69,7 +67,7 @@ The following list is generated automatically from all public repositories in th
 | [glinet-tailscale-updater](https://github.com/GLiNet-Community-Scripts/glinet-tailscale-updater) | This script updates the Tailscale installation on GL.iNet routers. | 900 | admonstrator | [admonstrator/glinet-tailscale-updater](https://github.com/admonstrator/glinet-tailscale-updater) | 24 Dec 2026 |
 | [glinet-wifi-calling-fix](https://github.com/GLiNet-Community-Scripts/glinet-wifi-calling-fix) (archived) | Fix for WiFi calling issues on GL.iNet routers | 0 | mikeyjmatthews | [mikeyjmatthews/glinet-wifi-calling-fix](https://github.com/mikeyjmatthews/glinet-wifi-calling-fix) | 11 Dec 2026 |
 | [glkvm](https://github.com/GLiNet-Community-Scripts/glkvm) | GL.iNet KVM firmware for remote control and management | 255 | gl-inet | [gl-inet/glkvm](https://github.com/gl-inet/glkvm) | 27 Aug 2026 |
-| [glkvm-cloud](https://github.com/GLiNet-Community-Scripts/glkvm-cloud) | Self-Deployed Lightweight KVM Cloud | 375 | gl-inet | [gl-inet/glkvm-cloud](https://github.com/gl-inet/glkvm-cloud) | 13 Nov 2026 |
+| [glkvm-cloud](https://github.com/GLiNet-Community-Scripts/glkvm-cloud) | Self-Deployed Lightweight KVM Cloud | 376 | gl-inet | [gl-inet/glkvm-cloud](https://github.com/gl-inet/glkvm-cloud) | 13 Nov 2026 |
 | [Issues](https://github.com/GLiNet-Community-Scripts/Issues) | Community discussion and support issues for GL.iNet Community Scripts | 0 | GLiNet-Community-Scripts | [GLiNet-Community-Scripts/Issues](https://github.com/GLiNet-Community-Scripts/Issues) | 17 Aug 2026 |
 | [luci-app-mobilenetwork](https://github.com/GLiNet-Community-Scripts/luci-app-mobilenetwork) | No description provided | 1 | genusmig | [genusmig/luci-app-mobilenetwork](https://github.com/genusmig/luci-app-mobilenetwork) | 17 Aug 2026 |
 | [MudiModem](https://github.com/GLiNet-Community-Scripts/MudiModem) | Modem control panel for the GL-E5800 (Mudi) stock web admin — band lock, cell lock, AT console, SIM/APN, community AT library. | 52 | kevinherzig | [kevinherzig/MudiModem](https://github.com/kevinherzig/MudiModem) | 24 Dec 2026 |
@@ -77,9 +75,9 @@ The following list is generated automatically from all public repositories in th
 | [openwrt-flint3](https://github.com/GLiNet-Community-Scripts/openwrt-flint3) | Mainline OpenWrt port for GL.iNet Flint 3 (GL-BE9300, IPQ5332) — qualcommbe/ipq53xx. LAN/WAN/DSA/VLAN/Wi-Fi 7 (tri-band MLO, DFS, 802.11k/v) working; ath12k firmware hang under sustained load still being chased. | 107 | perceival | [perceival/openwrt-flint3](https://github.com/perceival/openwrt-flint3) | 8 Oct 2026 |
 | [openwrt-starwatch](https://github.com/GLiNet-Community-Scripts/openwrt-starwatch) | Starlink dish monitoring & management for OpenWrt/GL.iNet routers — Go daemon, embedded dashboard, LuCI + GL.iNet panel apps, opkg packaging | 13 | keithah | [keithah/openwrt-starwatch](https://github.com/keithah/openwrt-starwatch) | 10 Nov 2026 |
 | [Overlook](https://github.com/GLiNet-Community-Scripts/Overlook) | Overlook is a MacOS-native remote console for GL.iNet GLKVM / Comet-style KVM devices. | 81 | rcawston | [rcawston/Overlook](https://github.com/rcawston/Overlook) | 13 Sept 2026 |
-| [RM520N-GL](https://github.com/GLiNet-Community-Scripts/RM520N-GL) | Quectel RM520N-GL is 5G IoT module specially optimized for IoT/eMBB applications. | 264 | 4IceG | [4IceG/RM520N-GL](https://github.com/4IceG/RM520N-GL) | 10 Nov 2026 |
+| [RM520N-GL](https://github.com/GLiNet-Community-Scripts/RM520N-GL) | Quectel RM520N-GL is 5G IoT module specially optimized for IoT/eMBB applications. | 265 | 4IceG | [4IceG/RM520N-GL](https://github.com/4IceG/RM520N-GL) | 10 Nov 2026 |
 | [RouterPilot](https://github.com/GLiNet-Community-Scripts/RouterPilot) | RouterPilot - A Windows desktop companion for monitoring and managing supported GL.iNet routers running AdGuard Home | 12 | TCDemo777 | [TCDemo777/RouterPilot](https://github.com/TCDemo777/RouterPilot) | 27 Nov 2026 |
-| [routewell](https://github.com/GLiNet-Community-Scripts/routewell) | An unofficial macOS app for Flint routers | 3 | simonsolts | [simonsolts/routewell](https://github.com/simonsolts/routewell) | 2 Dec 2026 |
+| [routewell](https://github.com/GLiNet-Community-Scripts/routewell) | An unofficial macOS app for Flint routers | 4 | simonsolts | [simonsolts/routewell](https://github.com/simonsolts/routewell) | 2 Dec 2026 |
 | [Tailscale-on-AP-mode](https://github.com/GLiNet-Community-Scripts/Tailscale-on-AP-mode) | No description provided | 3 | GLiNet-Community-Scripts | [GLiNet-Community-Scripts/Tailscale-on-AP-mode](https://github.com/GLiNet-Community-Scripts/Tailscale-on-AP-mode) | 12 Nov 2026 |
 | [wg-udp-relay](https://github.com/GLiNet-Community-Scripts/wg-udp-relay) | Simple private high-speed UDP intermediate relay for WireGuard VPN tunnels that includes support for self-hosted VPNs using dynamic IP endpoints (e.g. personal VPN setups) | 18 | RemoteToHome-io | [RemoteToHome-io/wg-udp-relay](https://github.com/RemoteToHome-io/wg-udp-relay) | 10 Nov 2026 |
 
